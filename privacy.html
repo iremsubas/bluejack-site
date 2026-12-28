@@ -22,6 +22,7 @@
 <li><b>Notifications (only if you allow them on your phone):</b> a push token, which is the address Apple gives your phone so notifications can reach it, and your phone's platform.</li>
 <li><b>Friend alerts:</b> your alert settings and game language, when friend alerts were last sent, and which friend you last pinged and when. We use these to send alerts in your language and to stop spam.</li>
 <li><b>Reports:</b> if you report a player, we store who reported whom, the reason and the time, so we can review it.</li>
+<li><b>Support messages:</b> if you write to us with the form on the Support page, we store your message, the language of the page, the time and, if you give it, your email address. We use these only to help you. To stop spam, we also keep a scrambled form of your IP address, which is removed when the next message arrives after a day has passed.</li>
 <li><b>Gameplay analytics:</b> a short list of game events (for example app opened, match started or finished, tutorial finished) with your account ID, display name, language, platform and basic device details (system version, screen size and time zone). We use this only to understand and improve the game. No IP address is stored with these events.</li>
 <li><b>Approximate location:</b> when the game sends these events, PostHog estimates where you are from your internet connection: country, region, city, postal code and approximate coordinates. This is a rough estimate that can be many kilometers off. It is stored with your account ID and used only to understand where our players are. The game never asks for your phone's location (GPS), and other players can't see this.</li>
 <li><b>Gameplay replays (only if you say yes):</b> the game asks you once whether it may save replays of your games. If you agree, it records the game's screens and your taps while you play, so we can find confusing parts and fix bugs. Anything you type, such as your email or sign-in code, is hidden and never recorded, and nothing outside the game is captured. Replays are stored with your account ID and display name, so we can tell whose game a replay shows, and are deleted automatically after 30 days. You can turn them off at any time in <b>Menu → Settings → Gameplay replays</b>. If you say no, no replays are made.</li>
@@ -32,7 +33,7 @@
 
 <h2>Services we use</h2>
 <ul>
-<li><b>Supabase</b> stores accounts, profiles, saves and social data, and sends sign-in code emails.</li>
+<li><b>Supabase</b> stores accounts, profiles, saves, social data and support messages, and sends sign-in code emails.</li>
 <li><b>PostHog</b> (EU servers) receives your account ID and display name with the gameplay analytics events described above and, if you agree, gameplay replays. It also estimates the approximate location described above.</li>
 <li><b>Apple</b> delivers friend alerts to your phone and processes any App Store purchases. We never see your payment details.</li>
 <li><b>GitHub</b> hosts the Mac and Windows downloads. The Windows app also contacts GitHub to look for new versions and download them. GitHub sees your IP address when this happens.</li>
@@ -48,7 +49,7 @@
 <p>You can turn each friend alert off in <b>Menu → Settings → Friend alerts</b>, or turn off all notifications in your phone's settings. We do not use notifications for advertising. Your push token is deleted from our server when you sign out or delete your account. If you delete the app, it is removed when Apple tells us the token no longer works.</p>
 
 <h2>Keeping and deleting your data</h2>
-<p>Your data is kept while your account exists. You can delete your account at any time in the game: <b>My Table → Account → Delete account</b>. This permanently deletes your account, profile, save, friends, blocks, reports you made, tournament entries, push token, alert settings and pings from our servers. Analytics events, approximate location, gameplay replays and the display name stored with them are deleted on request (see below).</p>
+<p>Your data is kept while your account exists. You can delete your account at any time in the game: <b>My Table → Account → Delete account</b>. This permanently deletes your account, profile, save, friends, blocks, reports you made, tournament entries, push token, alert settings and pings from our servers. Analytics events, approximate location, gameplay replays and the display name stored with them are deleted on request (see below). Messages sent through the Support page are kept until we no longer need them to help you, or until you ask us to delete them.</p>
 
 <h2>Hearts and gems</h2>
 <p>Each side starts a match with a few hearts and loses them by losing rounds; the side that runs out loses the match. Gems are earned by playing and are used only for cosmetic items. They have no real-world value and can't be exchanged for money or prizes.</p>
@@ -57,7 +58,7 @@
 <p>Bluejack is not directed at children under 13, and we do not knowingly collect data from them.</p>
 
 <h2>Your rights and contact</h2>
-<p>You can ask for a copy of your data, a correction, or deletion. Email us at <a href="mailto:support@bluejackpvp.com">support@bluejackpvp.com</a>.</p>
+<p>You can ask for a copy of your data, a correction, or deletion. Contact us through the <a href="support.html">Support page</a> or email <a href="mailto:support@bluejackpvp.com">support@bluejackpvp.com</a>.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, we will update this page and the date above.</p>
