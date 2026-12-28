@@ -26,7 +26,7 @@
 <img class="logo" src="../img/logo.webp" width="600" height="335" alt="Bluejack">
 <h1>Krupiyeye karşı değil, arkadaşlarına karşı blackjack</h1>
 <p>Herkes aynı anda kart çeker, 21'e en yakın el turu kazanır.</p>
-<div class="get"><a class="btn mac" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Mac.zip">Mac için indir<small>Ücretsiz, macOS 13 ve üstü</small></a><a class="btn alt pc" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Setup.exe">Windows için indir<small>Ücretsiz, Windows 10 ve 11</small></a><a class="btn alt ios" href="https://apps.apple.com/app/bluejack-pvp/id6834473956">iPhone için indir<small>App Store'da ücretsiz</small></a></div>
+<div class="get"><a class="btn mac" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Mac.dmg">Mac için indir<small>Ücretsiz, macOS 13 ve üstü</small></a><a class="btn alt pc" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Setup.exe">Windows için indir<small>Ücretsiz, Windows 10 ve 11</small></a><a class="btn alt ios" href="https://apps.apple.com/app/bluejack-pvp/id6834473956">iPhone için indir<small>App Store'da ücretsiz</small></a></div>
 <p class="note" role="status">Reklam ve uygulama içi satın alma yok. Birden fazla cihazda oynuyorsan aynı e-postayla gir, ilerlemen korunur.</p>
 </div>
 <div class="art"><img class="fan a" src="../img/card-koi.webp" width="340" height="500" alt=""><img class="fan b" src="../img/card-fox.webp" width="340" height="500" alt=""><img class="fan c" src="../img/card-kraken.webp" width="340" height="500" alt=""><img class="fan d" src="../img/card-moth.webp" width="340" height="500" alt=""><div class="win"><img src="../img/match.webp" width="780" height="1688" alt="Bluejack'in Mac uygulamasında 1v1 blackjack maçı"></div></div>
@@ -38,7 +38,7 @@ const ua = navigator.userAgent, get = document.querySelector('.get'), btns = [..
 const mine = get.querySelector(/iPhone|iPad|iPod/.test(ua) || (/Mac/.test(ua) && navigator.maxTouchPoints > 1) ? '.ios' : /Windows/.test(ua) ? '.pc' : '.mac');
 get.prepend(mine); btns.forEach(b => b.classList.toggle('alt', b !== mine));
 const say = (sel, text) => get.querySelector(sel).addEventListener('click', () => { document.querySelector('.note').textContent = text; });
-say('.mac', "İndiriliyor. Bitince zip dosyasını aç ve Bluejack'i Uygulamalar klasörüne sürükle.");
+say('.mac', "İndiriliyor. Bitince dosyayı aç ve Bluejack'i Uygulamalar klasörüne sürükle.");
 say('.pc', "İndiriliyor. Bitince dosyayı aç. Windows uyarı gösterirse More info, sonra Run anyway seç.");
 </script>
 </body></html>

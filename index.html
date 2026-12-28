@@ -87,7 +87,7 @@
 <img class="logo" src="img/logo.webp" width="600" height="335" alt="Bluejack">
 <h1>Blackjack against your friends, not a dealer</h1>
 <p>Everyone draws at once, and the hand closest to 21 takes the round.</p>
-<div class="get"><a class="btn mac" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Mac.zip">Download for Mac<small>Free, macOS 13 or later</small></a><a class="btn alt pc" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Setup.exe">Download for Windows<small>Free, Windows 10 or 11</small></a><a class="btn alt ios" href="https://apps.apple.com/app/bluejack-pvp/id6834473956">Get it for iPhone<small>Free on the App Store</small></a></div>
+<div class="get"><a class="btn mac" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Mac.dmg">Download for Mac<small>Free, macOS 13 or later</small></a><a class="btn alt pc" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Setup.exe">Download for Windows<small>Free, Windows 10 or 11</small></a><a class="btn alt ios" href="https://apps.apple.com/app/bluejack-pvp/id6834473956">Get it for iPhone<small>Free on the App Store</small></a></div>
 <p class="note" role="status">No ads, no in-app purchases. Playing on more than one device? Sign in with the same email to keep your progress.</p>
 </div>
 <div class="art"><img class="fan a" src="img/card-koi.webp" width="340" height="500" alt=""><img class="fan b" src="img/card-fox.webp" width="340" height="500" alt=""><img class="fan c" src="img/card-kraken.webp" width="340" height="500" alt=""><img class="fan d" src="img/card-moth.webp" width="340" height="500" alt=""><div class="win"><img src="img/match.webp" width="780" height="1688" alt="A 1v1 blackjack match in the Bluejack Mac app"></div></div>
@@ -99,7 +99,7 @@ const ua = navigator.userAgent, get = document.querySelector('.get'), btns = [..
 const mine = get.querySelector(/iPhone|iPad|iPod/.test(ua) || (/Mac/.test(ua) && navigator.maxTouchPoints > 1) ? '.ios' : /Windows/.test(ua) ? '.pc' : '.mac');
 get.prepend(mine); btns.forEach(b => b.classList.toggle('alt', b !== mine));
 const say = (sel, text) => get.querySelector(sel).addEventListener('click', () => { document.querySelector('.note').textContent = text; });
-say('.mac', "Downloading. When it finishes, open the zip and drag Bluejack into your Applications folder.");
+say('.mac', "Downloading. When it finishes, open the file and drag Bluejack onto the Applications folder.");
 say('.pc', "Downloading. When it finishes, open the file. If Windows shows a warning, choose More info, then Run anyway.");
 </script>
 </body></html>
