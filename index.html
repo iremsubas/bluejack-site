@@ -17,8 +17,9 @@
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="icon.png">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="home.css">
+<link rel="icon" type="image/png" href="icon.png">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -80,26 +81,50 @@
 }
 </script>
 </head>
-<body class="landing">
+<body class="home" data-mac="Downloading. When it finishes, open the file and drag Bluejack onto the Applications folder." data-pc="Downloading. When it finishes, open the file. If Windows shows a warning, choose More info, then Run anyway.">
 <nav class="bar"><a href="about.html">About</a><a href="how-to-play.html">How to play</a><a href="support.html">Support</a><a href="tr/" lang="tr">Türkçe</a></nav>
-<main class="hero">
-<div class="copy">
-<img class="logo" src="img/logo.webp" width="600" height="335" alt="Bluejack">
-<h1>Blackjack against your friends, not a dealer</h1>
-<p>Everyone draws at once, and the hand closest to 21 takes the round.</p>
-<div class="get"><a class="btn mac" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Mac.dmg">Download for Mac<small>Free, macOS 13 or later</small></a><a class="btn alt pc" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Setup.exe">Download for Windows<small>Free, Windows 10 or 11</small></a><a class="btn alt ios" href="https://apps.apple.com/app/bluejack-pvp/id6834473956">Get it for iPhone<small>Free on the App Store</small></a></div>
-<p class="note" role="status">No ads, no in-app purchases. Playing on more than one device? Sign in with the same email to keep your progress.</p>
-</div>
-<div class="art"><img class="fan a" src="img/card-koi.webp" width="340" height="500" alt=""><img class="fan b" src="img/card-fox.webp" width="340" height="500" alt=""><img class="fan c" src="img/card-kraken.webp" width="340" height="500" alt=""><img class="fan d" src="img/card-moth.webp" width="340" height="500" alt=""><div class="win"><img src="img/match.webp" width="780" height="1688" alt="A 1v1 blackjack match in the Bluejack Mac app"></div><img class="jack" src="img/jack.webp" width="1000" height="1000" alt=""></div>
+<main>
+<header class="top-video">
+<video class="wide" src="video/hero.mp4" poster="video/hero.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="Bluejack gameplay"></video>
+<video class="tall" src="video/1v1.mp4" poster="video/1v1.webp" width="480" height="1038" muted loop playsinline preload="none" aria-label="Bluejack gameplay"></video>
+<div class="title"><img src="img/logo.webp" width="600" height="335" alt="Bluejack"><h1>Blackjack against your friends, not a dealer</h1></div>
+<button type="button" class="pause" data-go="Play videos">Pause videos</button>
+</header>
+
+<section class="band play"><div class="in">
+<div><h2>Play now</h2><p>Free on iPhone, Mac and Windows. Everyone draws at once, and the hand closest to 21 takes the round.</p><div class="get"><a class="btn mac" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Mac.dmg">Download for Mac<small>Free, macOS 13 or later</small></a><a class="btn alt pc" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Setup.exe">Download for Windows<small>Free, Windows 10 or 11</small></a><a class="btn alt ios" href="https://apps.apple.com/app/bluejack-pvp/id6834473956">Get it for iPhone<small>Free on the App Store</small></a></div><p class="note" role="status">No ads, no in-app purchases. Playing on more than one device? Sign in with the same email to keep your progress.</p></div>
+<img class="jack" src="img/jack.webp" width="1000" height="1000" alt="">
+</div></section>
+
+<section class="band friends"><div class="in">
+<div class="phone"><video class="" src="video/2v2.mp4" poster="video/2v2.webp" width="480" height="1038" muted loop playsinline preload="none" aria-label="Bluejack gameplay"></video><img class="emo a" src="img/jack-smug.webp" width="256" height="256" loading="lazy" alt=""><img class="emo b" src="img/jack-gg.webp" width="256" height="256" loading="lazy" alt=""></div>
+<div><h2>Team up with friends</h2><p>Play 2v2 or 3v3 on the same side: your team's best hand goes up against theirs. Or challenge a friend to a live 1v1 and settle it.</p><a class="btn" href="blackjack-with-friends.html">How to play with friends</a></div>
+</div></section>
+
+<section class="band decks"><div class="in">
+<h2>Collect illustrated decks</h2><p>Every deck has its own back and its own court cards, and everyone at the table sees yours.</p>
+<div class="picker"><button type="button" class="arrow prev" aria-label="Previous deck"></button>
+<div class="cards"><img class="k" src="img/deck/kraken-k.webp" width="340" height="500" loading="lazy" alt=""><img class="b" src="img/deck/kraken.webp" width="300" height="441" loading="lazy" alt=""></div>
+<button type="button" class="arrow next" aria-label="Next deck"></button></div>
+<div class="which" aria-live="polite"><b>Kraken Deep</b><span class="Legendary">Legendary</span></div>
+<script type="application/json" id="decks">[["kraken", "Kraken Deep", "Legendary", "Legendary"], ["guardred", "Old Guard Red", "Rare", "Rare"], ["guardblue", "Old Guard Blue", "Rare", "Rare"], ["wheel", "Grand Wheel", "Epic", "Epic"], ["peacock", "Peacock Court", "Epic", "Epic"], ["banknote", "Banknote", "Epic", "Epic"], ["moth", "Moon Moth", "Legendary", "Legendary"], ["honey", "Honeycomb", "Rare", "Rare"], ["sun", "High Sun", "Rare", "Rare"], ["koi", "Koi Pond", "Epic", "Epic"], ["serpent", "Serpent Garden", "Epic", "Epic"], ["bone", "Rose & Bone", "Legendary", "Legendary"], ["toad", "Toadstool", "Rare", "Rare"], ["fox", "Fox Hollow", "Rare", "Rare"], ["scarab", "Winged Scarab", "Epic", "Epic"], ["crane", "Crane Dance", "Epic", "Epic"], ["raven", "Raven's Key", "Legendary", "Legendary"], ["tiger", "Tiger Palm", "Legendary", "Legendary"]]</script>
+</div></section>
+
+<section class="band modes"><div class="in">
+<div><h2>A variety of game modes</h2><div class="pick" role="group" aria-label="Game modes"><button type="button" aria-pressed="true" data-v="1v1" data-t="Six hearts each. Raise when you like your hand, or when you want them to think so.">1v1</button><button type="button" aria-pressed="false" data-v="2v2" data-t="Two against two. The best hand on each team decides the round.">2v2</button><button type="button" aria-pressed="false" data-v="3v3" data-t="Six players at one table, three on each side.">3v3</button><button type="button" aria-pressed="false" data-v="ffa" data-t="Three or four players. The best hand is safe, everyone else loses hearts.">Free for all</button><button type="button" aria-pressed="false" data-v="nolimit" data-t="No raise cap. Keep re-raising and one round can be worth every heart.">No Limit</button></div><p class="about" aria-live="polite">Six hearts each. Raise when you like your hand, or when you want them to think so.</p></div>
+<div class="phone"><video class="" src="video/1v1.mp4" poster="video/1v1.webp" width="480" height="1038" muted loop playsinline preload="none" aria-label="Bluejack gameplay"></video></div>
+</div></section>
+
+<section class="band arenas"><div class="in">
+<h2>Climb through nine arenas</h2><p>Win ranked matches, earn trophies and open the next arena.</p>
+<ol><li><img src="img/arena/bronze.webp" width="600" height="452" loading="lazy" alt=""><b>Clover Forest</b><span>Start here</span></li><li><img src="img/arena/silver.webp" width="600" height="452" loading="lazy" alt=""><b>Diamond Mine</b><span><img src="img/trophy.webp" width="22" height="22" alt="">300</span></li><li><img src="img/arena/gold.webp" width="600" height="452" loading="lazy" alt=""><b>Heart Gardens</b><span><img src="img/trophy.webp" width="22" height="22" alt="">700</span></li><li><img src="img/arena/platinum.webp" width="600" height="452" loading="lazy" alt=""><b>Spade Castle</b><span><img src="img/trophy.webp" width="22" height="22" alt="">1,200</span></li><li><img src="img/arena/emerald.webp" width="600" height="452" loading="lazy" alt=""><b>Jack's Harbor</b><span><img src="img/trophy.webp" width="22" height="22" alt="">1,800</span></li><li><img src="img/arena/ruby.webp" width="600" height="452" loading="lazy" alt=""><b>Queen's Palace</b><span><img src="img/trophy.webp" width="22" height="22" alt="">2,500</span></li><li><img src="img/arena/sapphire.webp" width="600" height="452" loading="lazy" alt=""><b>King's Throne Hall</b><span><img src="img/trophy.webp" width="22" height="22" alt="">3,300</span></li><li><img src="img/arena/diamond.webp" width="600" height="452" loading="lazy" alt=""><b>Joker Circus</b><span><img src="img/trophy.webp" width="22" height="22" alt="">4,200</span></li><li><img src="img/arena/blackdiamond.webp" width="600" height="452" loading="lazy" alt=""><b>Bluejack Skies</b><span><img src="img/trophy.webp" width="22" height="22" alt="">5,200</span></li></ol>
+</div></section>
+
+<section class="band end"><div class="in">
+<img class="jack" src="img/jack-wave.webp" width="256" height="256" loading="lazy" alt="">
+<h2>Take your seat</h2><p>The next hand is being dealt.</p><div class="get"><a class="btn mac" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Mac.dmg">Download for Mac<small>Free, macOS 13 or later</small></a><a class="btn alt pc" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Setup.exe">Download for Windows<small>Free, Windows 10 or 11</small></a><a class="btn alt ios" href="https://apps.apple.com/app/bluejack-pvp/id6834473956">Get it for iPhone<small>Free on the App Store</small></a></div><p class="note" role="status"></p>
+</div></section>
 </main>
-<footer class="foot"><span>© 2026 Bluejack</span><a href="blackjack-with-friends.html">With friends</a><a href="2v2-blackjack.html">2v2 blackjack</a><a href="privacy.html">Privacy</a></footer>
-<script>
-/* the button for the visitor's own device comes first; after a download, say what to do with the file */
-const ua = navigator.userAgent, get = document.querySelector('.get'), btns = [...get.children];
-const mine = get.querySelector(/iPhone|iPad|iPod/.test(ua) || (/Mac/.test(ua) && navigator.maxTouchPoints > 1) ? '.ios' : /Windows/.test(ua) ? '.pc' : '.mac');
-get.prepend(mine); btns.forEach(b => b.classList.toggle('alt', b !== mine));
-const say = (sel, text) => get.querySelector(sel).addEventListener('click', () => { document.querySelector('.note').textContent = text; });
-say('.mac', "Downloading. When it finishes, open the file and drag Bluejack onto the Applications folder.");
-say('.pc', "Downloading. When it finishes, open the file. If Windows shows a warning, choose More info, then Run anyway.");
-</script>
+<footer class="foot"><span>© 2026 Bluejack</span><a href="blackjack-with-friends.html">With friends</a><a href="2v2-blackjack.html">2v2 blackjack</a><a href="how-to-play.html">How to play</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></footer>
+<script src="home.js"></script>
 </body></html>
