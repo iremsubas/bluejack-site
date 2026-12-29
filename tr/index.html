@@ -16,29 +16,54 @@
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="../icon.png">
 <link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../home.css">
+<link rel="icon" type="image/png" href="../icon.png">
 </head>
-<body class="landing">
+<body class="home" data-mac="İndiriliyor. Bitince dosyayı aç ve Bluejack&#x27;i Uygulamalar klasörüne sürükle." data-pc="İndiriliyor. Bitince dosyayı aç. Windows uyarı gösterirse More info, sonra Run anyway seç.">
 <nav class="bar"><a href="about.html">Hakkında</a><a href="how-to-play.html">Nasıl oynanır</a><a href="support.html">Destek</a><a href="../" lang="en">English</a></nav>
-<main class="hero">
-<div class="copy">
-<img class="logo" src="../img/logo.webp" width="600" height="335" alt="Bluejack">
-<h1>Krupiyeye karşı değil, arkadaşlarına karşı blackjack</h1>
-<p>Herkes aynı anda kart çeker, 21'e en yakın el turu kazanır.</p>
-<div class="get"><a class="btn mac" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Mac.dmg">Mac için indir<small>Ücretsiz, macOS 13 ve üstü</small></a><a class="btn alt pc" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Setup.exe">Windows için indir<small>Ücretsiz, Windows 10 ve 11</small></a><a class="btn alt ios" href="https://apps.apple.com/app/bluejack-pvp/id6834473956">iPhone için indir<small>App Store'da ücretsiz</small></a></div>
-<p class="note" role="status">Reklam ve uygulama içi satın alma yok. Birden fazla cihazda oynuyorsan aynı e-postayla gir, ilerlemen korunur.</p>
-</div>
-<div class="art"><img class="fan a" src="../img/card-koi.webp" width="340" height="500" alt=""><img class="fan b" src="../img/card-fox.webp" width="340" height="500" alt=""><img class="fan c" src="../img/card-kraken.webp" width="340" height="500" alt=""><img class="fan d" src="../img/card-moth.webp" width="340" height="500" alt=""><div class="win"><img src="../img/match.webp" width="780" height="1688" alt="Bluejack'in Mac uygulamasında 1v1 blackjack maçı"></div><img class="jack" src="../img/jack.webp" width="1000" height="1000" alt=""></div>
+<main>
+<header class="top-video">
+<video class="wide" src="../video/hero.mp4" poster="../video/hero.webp" width="1600" height="900" muted loop playsinline preload="none" aria-label="Bluejack oyun görüntüsü"></video>
+<video class="tall" src="../video/1v1.mp4" poster="../video/1v1.webp" width="480" height="1038" muted loop playsinline preload="none" aria-label="Bluejack oyun görüntüsü"></video>
+<div class="title"><img src="../img/logo.webp" width="600" height="335" alt="Bluejack"><h1>Krupiyeye karşı değil, arkadaşlarına karşı blackjack</h1></div>
+<button type="button" class="pause" data-go="Videoları oynat">Videoları durdur</button>
+</header>
+
+<section class="band play"><div class="in">
+<div><h2>Hemen oyna</h2><p>iPhone, Mac ve Windows'ta ücretsiz. Herkes aynı anda kart çeker, 21'e en yakın el turu kazanır.</p><div class="get"><a class="btn mac" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Mac.dmg">Mac için indir<small>Ücretsiz, macOS 13 ve üstü</small></a><a class="btn alt pc" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Setup.exe">Windows için indir<small>Ücretsiz, Windows 10 ve 11</small></a><a class="btn alt ios" href="https://apps.apple.com/app/bluejack-pvp/id6834473956">iPhone için indir<small>App Store'da ücretsiz</small></a></div><p class="note" role="status">Reklam ve uygulama içi satın alma yok. Birden fazla cihazda oynuyorsan aynı e-postayla gir, ilerlemen korunur.</p></div>
+<img class="jack" src="../img/jack.webp" width="1000" height="1000" alt="">
+</div></section>
+
+<section class="band friends"><div class="in">
+<div class="phone"><video class="" src="../video/2v2.mp4" poster="../video/2v2.webp" width="480" height="1038" muted loop playsinline preload="none" aria-label="Bluejack oyun görüntüsü"></video><img class="emo a" src="../img/jack-smug.webp" width="256" height="256" loading="lazy" alt=""><img class="emo b" src="../img/jack-gg.webp" width="256" height="256" loading="lazy" alt=""></div>
+<div><h2>Arkadaşlarınla takım kur</h2><p>2v2 ya da 3v3'te aynı tarafta oynayın: takımınızın en iyi eli rakibin en iyi eliyle karşılaşır. Ya da arkadaşına canlı 1v1'de meydan oku.</p><a class="btn" href="how-to-play.html">Nasıl oynanır</a></div>
+</div></section>
+
+<section class="band decks"><div class="in">
+<h2>Resimli desteleri topla</h2><p>Her destenin kendi arka yüzü ve kendi resimli kartları var. Masadaki herkes senin desteni görür.</p>
+<div class="picker"><button type="button" class="arrow prev" aria-label="Önceki deste"></button>
+<div class="cards"><img class="k" src="../img/deck/kraken-k.webp" width="340" height="500" loading="lazy" alt=""><img class="b" src="../img/deck/kraken.webp" width="300" height="441" loading="lazy" alt=""></div>
+<button type="button" class="arrow next" aria-label="Sonraki deste"></button></div>
+<div class="which" aria-live="polite"><b>Kraken Deep</b><span class="Legendary">Efsanevi</span></div>
+<script type="application/json" id="decks">[["kraken", "Kraken Deep", "Legendary", "Efsanevi"], ["guardred", "Old Guard Red", "Rare", "Nadir"], ["guardblue", "Old Guard Blue", "Rare", "Nadir"], ["wheel", "Grand Wheel", "Epic", "Epik"], ["peacock", "Peacock Court", "Epic", "Epik"], ["banknote", "Banknote", "Epic", "Epik"], ["moth", "Moon Moth", "Legendary", "Efsanevi"], ["honey", "Honeycomb", "Rare", "Nadir"], ["sun", "High Sun", "Rare", "Nadir"], ["koi", "Koi Pond", "Epic", "Epik"], ["serpent", "Serpent Garden", "Epic", "Epik"], ["bone", "Rose & Bone", "Legendary", "Efsanevi"], ["toad", "Toadstool", "Rare", "Nadir"], ["fox", "Fox Hollow", "Rare", "Nadir"], ["scarab", "Winged Scarab", "Epic", "Epik"], ["crane", "Crane Dance", "Epic", "Epik"], ["raven", "Raven's Key", "Legendary", "Efsanevi"], ["tiger", "Tiger Palm", "Legendary", "Efsanevi"]]</script>
+</div></section>
+
+<section class="band modes"><div class="in">
+<div><h2>Çeşit çeşit oyun modu</h2><div class="pick" role="group" aria-label="Oyun modları"><button type="button" aria-pressed="true" data-v="1v1" data-t="Herkes altı kalple başlar. Elin iyiyse artır, ya da rakibin öyle sansın.">1v1</button><button type="button" aria-pressed="false" data-v="2v2" data-t="İkiye iki. Turu her takımın en iyi eli belirler.">2v2</button><button type="button" aria-pressed="false" data-v="3v3" data-t="Bir masada altı oyuncu, her tarafta üç kişi.">3v3</button><button type="button" aria-pressed="false" data-v="ffa" data-t="Üç ya da dört oyuncu. En iyi el güvende, diğer herkes kalp kaybeder.">Herkes tek</button><button type="button" aria-pressed="false" data-v="nolimit" data-t="Artırma sınırı yok. Artırmaya devam et, tek el bütün kalplere bedel olabilir.">No Limit</button></div><p class="about" aria-live="polite">Herkes altı kalple başlar. Elin iyiyse artır, ya da rakibin öyle sansın.</p></div>
+<div class="phone"><video class="" src="../video/1v1.mp4" poster="../video/1v1.webp" width="480" height="1038" muted loop playsinline preload="none" aria-label="Bluejack oyun görüntüsü"></video></div>
+</div></section>
+
+<section class="band arenas"><div class="in">
+<h2>Dokuz arenada yüksel</h2><p>Dereceli maç kazan, kupa topla, sıradaki arenayı aç.</p>
+<ol><li><img src="../img/arena/bronze.webp" width="600" height="452" loading="lazy" alt=""><b>Clover Forest</b><span>Buradan başla</span></li><li><img src="../img/arena/silver.webp" width="600" height="452" loading="lazy" alt=""><b>Diamond Mine</b><span><img src="../img/trophy.webp" width="22" height="22" alt="">300</span></li><li><img src="../img/arena/gold.webp" width="600" height="452" loading="lazy" alt=""><b>Heart Gardens</b><span><img src="../img/trophy.webp" width="22" height="22" alt="">700</span></li><li><img src="../img/arena/platinum.webp" width="600" height="452" loading="lazy" alt=""><b>Spade Castle</b><span><img src="../img/trophy.webp" width="22" height="22" alt="">1.200</span></li><li><img src="../img/arena/emerald.webp" width="600" height="452" loading="lazy" alt=""><b>Jack's Harbor</b><span><img src="../img/trophy.webp" width="22" height="22" alt="">1.800</span></li><li><img src="../img/arena/ruby.webp" width="600" height="452" loading="lazy" alt=""><b>Queen's Palace</b><span><img src="../img/trophy.webp" width="22" height="22" alt="">2.500</span></li><li><img src="../img/arena/sapphire.webp" width="600" height="452" loading="lazy" alt=""><b>King's Throne Hall</b><span><img src="../img/trophy.webp" width="22" height="22" alt="">3.300</span></li><li><img src="../img/arena/diamond.webp" width="600" height="452" loading="lazy" alt=""><b>Joker Circus</b><span><img src="../img/trophy.webp" width="22" height="22" alt="">4.200</span></li><li><img src="../img/arena/blackdiamond.webp" width="600" height="452" loading="lazy" alt=""><b>Bluejack Skies</b><span><img src="../img/trophy.webp" width="22" height="22" alt="">5.200</span></li></ol>
+</div></section>
+
+<section class="band end"><div class="in">
+<img class="jack" src="../img/jack-wave.webp" width="256" height="256" loading="lazy" alt="">
+<h2>Masaya otur</h2><p>Sıradaki el dağıtılıyor.</p><div class="get"><a class="btn mac" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Mac.dmg">Mac için indir<small>Ücretsiz, macOS 13 ve üstü</small></a><a class="btn alt pc" href="https://github.com/iremsubas/bluejack-site/releases/latest/download/Bluejack-Setup.exe">Windows için indir<small>Ücretsiz, Windows 10 ve 11</small></a><a class="btn alt ios" href="https://apps.apple.com/app/bluejack-pvp/id6834473956">iPhone için indir<small>App Store'da ücretsiz</small></a></div><p class="note" role="status"></p>
+</div></section>
 </main>
-<footer class="foot"><span>© 2026 Bluejack</span><a href="../privacy.html">Gizlilik (İngilizce)</a></footer>
-<script>
-/* the button for the visitor's own device comes first; after a download, say what to do with the file */
-const ua = navigator.userAgent, get = document.querySelector('.get'), btns = [...get.children];
-const mine = get.querySelector(/iPhone|iPad|iPod/.test(ua) || (/Mac/.test(ua) && navigator.maxTouchPoints > 1) ? '.ios' : /Windows/.test(ua) ? '.pc' : '.mac');
-get.prepend(mine); btns.forEach(b => b.classList.toggle('alt', b !== mine));
-const say = (sel, text) => get.querySelector(sel).addEventListener('click', () => { document.querySelector('.note').textContent = text; });
-say('.mac', "İndiriliyor. Bitince dosyayı aç ve Bluejack'i Uygulamalar klasörüne sürükle.");
-say('.pc', "İndiriliyor. Bitince dosyayı aç. Windows uyarı gösterirse More info, sonra Run anyway seç.");
-</script>
+<footer class="foot"><span>© 2026 Bluejack</span><a href="how-to-play.html">Nasıl oynanır</a><a href="support.html">Destek</a><a href="../privacy.html">Gizlilik (İngilizce)</a></footer>
+<script src="../home.js"></script>
 </body></html>
