@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0f0721">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>Bluejack sign-in</title>
+<link rel="icon" type="image/png" href="icon.png">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0f0721;color:#fff;font:600 18px/1.4 system-ui,sans-serif;text-align:center}img{width:220px;height:auto}a{display:inline-block;margin-top:20px;padding:14px 28px;border-radius:14px;background:#ffc93c;color:#2a1600;text-decoration:none}a[hidden]{display:none}</style></head>
+<body><div><img src="img/logo.webp" width="600" height="335" alt="Bluejack"><p id="t">Returning to Bluejack…</p><a id="go" hidden>Open Bluejack</a></div>
+<script>
+/* Google sign-in in the game comes back here, and this page hands Google's answer to the app. Nothing is stored or sent
+   anywhere, and the answer only works together with a one-time number that stays inside the app. */
+(function () {
+  var tr = /^tr/i.test(navigator.language || ''), a = location.hash.slice(1), t = document.getElementById('t'), go = document.getElementById('go');
+  if (tr) { document.documentElement.lang = 'tr'; t.textContent = 'Bluejack’e dönülüyor…'; go.textContent = 'Bluejack’i aç'; }
+  if (!/(^|&)state=/.test(a)) { t.textContent = tr ? 'Giriş yapmak için Bluejack uygulamasını aç.' : 'Open the Bluejack app to sign in.'; return; }
+  history.replaceState(null, '', location.pathname);
+  go.href = 'com.bluejack.app://auth?' + a; go.hidden = false;
+  addEventListener('load', function () { setTimeout(function () { location.replace(go.href); }, 50); });
+})();
+</script></body></html>
